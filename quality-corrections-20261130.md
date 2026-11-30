@@ -11,3 +11,7 @@ Remainder is computed from unillustrated source parts, not 284 minus integrated 
 Native crop audit: detect real gutters per row, inspect red-box overlay and every native crop, preserve aspect ratio. Publish each accepted revision separately and verify successful Pages SHA before the next push.
 
 Revisions010/011 complete: 32 unique registered scenes replaced, no new-scene credit. Scene0153 received an additional single-panel generation to remove a duplicated Slim pose. Both source parts now map every paragraph contiguously.
+
+Earlier grid0129 also needs source-local review: Slim is drawn dismounted with sharper face design instead of the approved round-eyed mounted source lock. Scenes0129-0144 flagged review_required. These are not counted as newly completed scenes.
+
+Chapter3 scenes0065-0096 are flagged for full review owing to documented hats/colt visual mismatches; flagging is not a claim that every panel has the same defect. Existing revision queue now covers 48 registered scenes (3 grids) separately from new source candidates.
