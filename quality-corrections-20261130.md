@@ -9,3 +9,5 @@ Revisions preserve scene IDs 0145–0176 and replace source mappings with contig
 Remainder is computed from unillustrated source parts, not 284 minus integrated count. Chapter6 Part2 through chapter10 totals 114 preliminary candidates (15+17+14+28+22+18), minimum 8 new grids, plus earlier defect revisions. Count can change after semantic scene approval.
 
 Native crop audit: detect real gutters per row, inspect red-box overlay and every native crop, preserve aspect ratio. Publish each accepted revision separately and verify successful Pages SHA before the next push.
+
+Revisions010/011 complete: 32 unique registered scenes replaced, no new-scene credit. Scene0153 received an additional single-panel generation to remove a duplicated Slim pose. Both source parts now map every paragraph contiguously.

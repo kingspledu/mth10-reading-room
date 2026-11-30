@@ -3226,13 +3226,14 @@
     "text": "The sky was dark by the time they got to the rise. The wind was cool, almost cold.\n\n“Whoa,” said Slim.",
     "asset": "assets/mth10-scene-0161.webp",
     "crop": [
-      4,
-      3,
+      6,
+      6,
       379,
-      251
+      252
     ],
-    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
     "id": "mth10-scene-0162",
@@ -3245,13 +3246,14 @@
     "text": "Dusty slowed to a halt.",
     "asset": "assets/mth10-scene-0162.webp",
     "crop": [
-      392,
-      3,
-      763,
-      251
+      391,
+      6,
+      762,
+      252
     ],
-    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
     "id": "mth10-scene-0163",
@@ -3265,152 +3267,160 @@
     "text": "“They’re camped down there,” Slim said in a low voice. “In that patch of trees.”\n\nJack saw a campfire at the bottom of the slope. He saw the horses gathered in a dark clump. One let out a loud whinny.",
     "asset": "assets/mth10-scene-0163.webp",
     "crop": [
-      776,
-      3,
+      775,
+      6,
       1147,
-      251
+      252
     ],
-    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
     "id": "mth10-scene-0164",
     "chapter": 6,
     "part": 1,
     "paragraphs": [
-      6
+      6,
+      7
     ],
     "page": "part-06-01.html",
-    "text": "“Hear that?” said Slim. “The mare. She senses Sunset is nearby.”",
+    "text": "“Hear that?” said Slim. “The mare. She senses Sunset is nearby.”\n\nThe mare whinnied again.",
     "asset": "assets/mth10-scene-0164.webp",
     "crop": [
-      1160,
-      3,
-      1531,
-      251
+      1159,
+      5,
+      1530,
+      252
     ],
-    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
     "id": "mth10-scene-0165",
     "chapter": 6,
     "part": 1,
     "paragraphs": [
-      7,
       8
     ],
     "page": "part-06-01.html",
-    "text": "The mare whinnied again.\n\n“Sounds like she’s tied to a tree,” said Slim. “I think the rest of the herd are loose.”",
+    "text": "“Sounds like she’s tied to a tree,” said Slim. “I think the rest of the herd are loose.”",
     "asset": "assets/mth10-scene-0165.webp",
     "crop": [
-      3,
-      262,
+      6,
+      261,
       379,
-      506
+      507
     ],
-    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
     "id": "mth10-scene-0166",
     "chapter": 6,
     "part": 1,
     "paragraphs": [
-      9,
-      10
+      9
     ],
     "page": "part-06-01.html",
-    "text": "“What’s our plan?” whispered Jack.\n\n“Smiley, you stay here and guard Sunset,” said Slim.",
+    "text": "“What’s our plan?” whispered Jack.",
     "asset": "assets/mth10-scene-0166.webp",
     "crop": [
-      392,
-      262,
-      763,
-      506
+      391,
+      261,
+      762,
+      507
     ],
-    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
     "id": "mth10-scene-0167",
     "chapter": 6,
     "part": 1,
     "paragraphs": [
-      11,
-      12
+      10,
+      11
     ],
     "page": "part-06-01.html",
-    "text": "“Right,” said Annie.\n\n“Shorty, you and I ride down near their camp,” said Slim. “You keep Dusty quiet while I cut the mare loose.”",
+    "text": "“Smiley, you stay here and guard Sunset,” said Slim.\n\n“Right,” said Annie.",
     "asset": "assets/mth10-scene-0167.webp",
     "crop": [
-      776,
-      262,
+      775,
+      261,
       1147,
-      506
+      507
     ],
-    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
     "id": "mth10-scene-0168",
     "chapter": 6,
     "part": 1,
     "paragraphs": [
-      13,
-      14
+      12,
+      13
     ],
     "page": "part-06-01.html",
-    "text": "How do you keep a horse quiet? wondered Jack.\n\n“Once the mare’s loose, she’ll break for Sunset,” said Slim. “Then you and Sunset take off, Smiley.”",
+    "text": "“Shorty, you and I ride down near their camp,” said Slim. “You keep Dusty quiet while I cut the mare loose.”\n\nHow do you keep a horse quiet? wondered Jack.",
     "asset": "assets/mth10-scene-0168.webp",
     "crop": [
-      1160,
-      262,
-      1531,
-      506
+      1159,
+      261,
+      1530,
+      507
     ],
-    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
     "id": "mth10-scene-0169",
     "chapter": 6,
     "part": 1,
     "paragraphs": [
-      15,
-      16
+      14,
+      15
     ],
     "page": "part-06-01.html",
-    "text": "“Got it,” said Annie.\n\n“Then we’ll split the wind,” said Slim.",
+    "text": "“Once the mare’s loose, she’ll break for Sunset,” said Slim. “Then you and Sunset take off, Smiley.”\n\n“Got it,” said Annie.",
     "asset": "assets/mth10-scene-0169.webp",
     "crop": [
-      6,
+      5,
       517,
-      379,
-      746
+      380,
+      749
     ],
-    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
     "id": "mth10-scene-0170",
     "chapter": 6,
     "part": 1,
     "paragraphs": [
+      16,
       17,
       18
     ],
     "page": "part-06-01.html",
-    "text": "What’s that mean? wondered Jack.\n\n“Till we get to Blue Canyon,” said Slim.",
+    "text": "“Then we’ll split the wind,” said Slim.\n\nWhat’s that mean? wondered Jack.\n\n“Till we get to Blue Canyon,” said Slim.",
     "asset": "assets/mth10-scene-0170.webp",
     "crop": [
-      393,
+      392,
       517,
       763,
-      746
+      749
     ],
-    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
     "id": "mth10-scene-0171",
@@ -3424,13 +3434,14 @@
     "text": "Where’s that? wondered Jack.\n\n“All set? Any questions?” asked Slim.",
     "asset": "assets/mth10-scene-0171.webp",
     "crop": [
-      777,
+      776,
       517,
       1147,
-      746
+      749
     ],
-    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
     "id": "mth10-scene-0172",
@@ -3444,13 +3455,14 @@
     "text": "“Nope,” said Annie cheerfully.\n\nYup, about a million, thought Jack.",
     "asset": "assets/mth10-scene-0172.webp",
     "crop": [
-      1161,
+      1159,
       517,
-      1531,
-      746
+      1530,
+      749
     ],
-    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
     "id": "mth10-scene-0173",
@@ -3458,59 +3470,65 @@
     "part": 1,
     "paragraphs": [
       23,
-      24
+      24,
+      25
     ],
     "page": "part-06-01.html",
-    "text": "“Okay, pardners,” said Slim. “See ya soon, Smiley. Come on, Shorty.”\n\n“Have fun,” said Annie.",
+    "text": "“Okay, pardners,” said Slim. “See ya soon, Smiley. Come on, Shorty.”\n\n“Have fun,” said Annie.\n\nFun? thought Jack. Is she nuts? Our lives are at stake.",
     "asset": "assets/mth10-scene-0173.webp",
     "crop": [
-      6,
-      756,
-      379,
-      1017
+      5,
+      759,
+      380,
+      1018
     ],
-    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
     "id": "mth10-scene-0174",
     "chapter": 6,
     "part": 1,
     "paragraphs": [
-      25,
-      27
+      26,
+      27,
+      28,
+      29
     ],
     "page": "part-06-01.html",
-    "text": "Fun? thought Jack. Is she nuts? Our lives are at stake.\n\nMaybe now I can ask Slim some questions, thought Jack.",
+    "text": "Slim snapped his reins. Dusty started down the rise. Their way was lit by a nearly full moon and a million stars.\n\nMaybe now I can ask Slim some questions, thought Jack.\n\nBut just then voices came from the rustlers’ camp. They were mean voices, followed by mean laughter.\n\nA chill went through Jack.",
     "asset": "assets/mth10-scene-0174.webp",
     "crop": [
-      393,
-      756,
-      762,
-      1017
+      392,
+      759,
+      763,
+      1018
     ],
-    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
     "id": "mth10-scene-0175",
     "chapter": 6,
     "part": 1,
     "paragraphs": [
-      28,
+      30,
       31
     ],
     "page": "part-06-01.html",
-    "text": "But just then voices came from the rustlers’ camp. They were mean voices, followed by mean laughter.\n\n“This is far enough,” whispered Slim. He slipped off of Dusty.",
+    "text": "Dusty halted.\n\n“This is far enough,” whispered Slim. He slipped off of Dusty.",
     "asset": "assets/mth10-scene-0175.webp",
     "crop": [
-      777,
-      756,
-      1147,
-      1017
+      776,
+      759,
+      1148,
+      1020
     ],
-    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
     "id": "mth10-scene-0176",
@@ -3518,18 +3536,23 @@
     "part": 1,
     "paragraphs": [
       32,
+      33,
+      34,
+      35,
+      36,
       37
     ],
     "page": "part-06-01.html",
-    "text": "“Keep him here,” Slim whispered to Jack, “and keep him quiet.”\n\nOh, no! thought Jack. He tried to think of the rules on how to treat a horse.",
+    "text": "“Keep him here,” Slim whispered to Jack, “and keep him quiet.”\n\n“Wait—” whispered Jack. He needed more information.\n\nBut Slim was gone.\n\nJack gripped the reins and held his breath. He hoped Dusty wouldn’t do anything.\n\nFor a moment Dusty was still. But then he snorted and began walking.\n\nOh, no! thought Jack. He tried to think of the rules on how to treat a horse.",
     "asset": "assets/mth10-scene-0176.webp",
     "crop": [
-      1161,
-      756,
-      1531,
-      1017
+      1160,
+      759,
+      1530,
+      1020
     ],
-    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   }
 ]
