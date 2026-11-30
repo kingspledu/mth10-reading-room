@@ -2892,13 +2892,14 @@
     "text": "“They said they were going to camp over the rise,” said Jack.",
     "asset": "assets/mth10-scene-0145.webp",
     "crop": [
-      4,
-      5,
-      378,
-      250
+      8,
+      8,
+      380,
+      251
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
     "id": "mth10-scene-0146",
@@ -2911,13 +2912,14 @@
     "text": "“Hmm, must be over yonder,” said Slim. He looked at a low rise in the distance. The sun was a red ball above it.",
     "asset": "assets/mth10-scene-0146.webp",
     "crop": [
-      392,
-      5,
+      393,
+      8,
       762,
-      250
+      251
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
     "id": "mth10-scene-0147",
@@ -2932,12 +2934,13 @@
     "asset": "assets/mth10-scene-0147.webp",
     "crop": [
       776,
-      5,
-      1145,
-      250
+      8,
+      1144,
+      251
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
     "id": "mth10-scene-0148",
@@ -2951,13 +2954,14 @@
     "text": "“No, we have to stay here,” Jack said quickly. Now that Slim could help Sunset, Jack wanted to look for the answer to the riddle. Plus, he still wanted to take off his boots.\n\n“Shorty’s right to be scared,” Slim said to Annie. “This is no job for young’uns.”",
     "asset": "assets/mth10-scene-0148.webp",
     "crop": [
-      1160,
-      5,
-      1531,
-      250
+      1158,
+      8,
+      1530,
+      251
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
     "id": "mth10-scene-0149",
@@ -2971,13 +2975,14 @@
     "text": "“Scared?” said Jack.\n\n“Oh, please! I want to go,” said Annie.",
     "asset": "assets/mth10-scene-0149.webp",
     "crop": [
-      6,
-      262,
-      378,
-      506
+      8,
+      264,
+      380,
+      505
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
     "id": "mth10-scene-0150",
@@ -2990,13 +2995,14 @@
     "text": "Slim looked at Jack. “And what do you want, Shorty?”",
     "asset": "assets/mth10-scene-0150.webp",
     "crop": [
-      392,
-      262,
+      394,
+      264,
       762,
-      506
+      505
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
     "id": "mth10-scene-0151",
@@ -3011,12 +3017,13 @@
     "asset": "assets/mth10-scene-0151.webp",
     "crop": [
       776,
-      262,
-      1145,
-      506
+      264,
+      1144,
+      505
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
     "id": "mth10-scene-0152",
@@ -3030,13 +3037,14 @@
     "text": "“What about your stagecoach?” asked Slim.\n\n“It’s not coming until tomorrow,” Annie said quickly.",
     "asset": "assets/mth10-scene-0152.webp",
     "crop": [
-      1160,
-      262,
-      1531,
-      506
+      1158,
+      264,
+      1528,
+      505
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
     "id": "mth10-scene-0153",
@@ -3049,13 +3057,16 @@
     "text": "“Well … ” Slim scratched his chin. “I reckon I could use some brave, smart help. But you have to do everything I say.”",
     "asset": "assets/mth10-scene-0153.webp",
     "crop": [
-      6,
-      517,
-      378,
-      758
+      8,
+      2,
+      1566,
+      1001
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2,
+    "source_image": "source_images/scene-0153-v2-single.png",
+    "revision_note": "Removed duplicate Slim temporal pose by dedicated single-panel generation; outer black edge trimmed 8px."
   },
   {
     "id": "mth10-scene-0154",
@@ -3069,36 +3080,57 @@
     "text": "“We will!” said Annie. “Can I ride Sunset?”\n\n“I wouldn’t say ‘yes’ to many kids, Smiley, but you seem to have a knack with horses,” said Slim. “Now, hang on tight to his mane, I’ll just pull him along behind me.”",
     "asset": "assets/mth10-scene-0154.webp",
     "crop": [
-      392,
-      517,
+      394,
+      518,
       762,
-      758
+      756
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
     "id": "mth10-scene-0155",
     "chapter": 5,
     "part": 2,
     "paragraphs": [
-      17,
-      18
+      17
     ],
     "page": "part-05-02.html",
-    "text": "Slim slipped the rope off the post. Then he held his hand out to Jack.\n\n“Put your foot in the stirrup, Shorty. And grab my hand,” said Slim.",
+    "text": "Slim slipped the rope off the post. Then he held his hand out to Jack.",
     "asset": "assets/mth10-scene-0155.webp",
     "crop": [
       776,
-      517,
-      1145,
-      758
+      518,
+      1144,
+      756
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
     "id": "mth10-scene-0156",
+    "chapter": 5,
+    "part": 2,
+    "paragraphs": [
+      18
+    ],
+    "page": "part-05-02.html",
+    "text": "“Put your foot in the stirrup, Shorty. And grab my hand,” said Slim.",
+    "asset": "assets/mth10-scene-0156.webp",
+    "crop": [
+      1159,
+      518,
+      1527,
+      756
+    ],
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
+  },
+  {
+    "id": "mth10-scene-0157",
     "chapter": 5,
     "part": 2,
     "paragraphs": [
@@ -3107,18 +3139,19 @@
     ],
     "page": "part-05-02.html",
     "text": "Jack did as Slim said. Slim pulled him onto the front of his saddle.\n\nJack held on to the saddle horn.",
-    "asset": "assets/mth10-scene-0156.webp",
+    "asset": "assets/mth10-scene-0157.webp",
     "crop": [
-      1160,
-      517,
-      1531,
-      758
+      8,
+      768,
+      380,
+      1015
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
-    "id": "mth10-scene-0157",
+    "id": "mth10-scene-0158",
     "chapter": 5,
     "part": 2,
     "paragraphs": [
@@ -3127,55 +3160,39 @@
     ],
     "page": "part-05-02.html",
     "text": "“Sit tight,” said Slim. “It’s not far.”\n\nSlim snapped his reins. Dusty took off with Sunset right behind him.",
-    "asset": "assets/mth10-scene-0157.webp",
-    "crop": [
-      6,
-      771,
-      378,
-      1016
-    ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
-    "status": "integrated"
-  },
-  {
-    "id": "mth10-scene-0158",
-    "chapter": 5,
-    "part": 2,
-    "paragraphs": [
-      23,
-      24
-    ],
-    "page": "part-05-02.html",
-    "text": "Jack bounced up and down. His boots hurt. The sunlight blinded him.\n\n“Giddy-up!” said Slim.",
     "asset": "assets/mth10-scene-0158.webp",
     "crop": [
-      392,
-      771,
+      394,
+      768,
       762,
-      1016
+      1015
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
     "id": "mth10-scene-0159",
     "chapter": 5,
     "part": 2,
     "paragraphs": [
+      23,
+      24,
       25,
       26
     ],
     "page": "part-05-02.html",
-    "text": "“Giddy-up!” said Annie.\n\nThe horses galloped across the prairie, dust flying from their hooves.",
+    "text": "Jack bounced up and down. His boots hurt. The sunlight blinded him.\n\n“Giddy-up!” said Slim.\n\n“Giddy-up!” said Annie.\n\nThe horses galloped across the prairie, dust flying from their hooves.",
     "asset": "assets/mth10-scene-0159.webp",
     "crop": [
       776,
-      771,
-      1145,
-      1016
+      768,
+      1144,
+      1015
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
     "id": "mth10-scene-0160",
@@ -3188,13 +3205,14 @@
     "text": "“Ah-choo!” Jack sneezed as he bounced along into the setting sun.",
     "asset": "assets/mth10-scene-0160.webp",
     "crop": [
-      1160,
-      771,
-      1530,
-      1018
+      1158,
+      768,
+      1527,
+      1016
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
-    "status": "integrated"
+    "review": "v2 actual character sheets and source events visually compared; real gutter overlay and all native crops inspected",
+    "status": "integrated",
+    "revision": 2
   },
   {
     "id": "mth10-scene-0161",
@@ -3213,7 +3231,7 @@
       379,
       251
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
+    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
     "status": "integrated"
   },
   {
@@ -3232,7 +3250,7 @@
       763,
       251
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
+    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
     "status": "integrated"
   },
   {
@@ -3252,7 +3270,7 @@
       1147,
       251
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
+    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
     "status": "integrated"
   },
   {
@@ -3271,7 +3289,7 @@
       1531,
       251
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
+    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
     "status": "integrated"
   },
   {
@@ -3291,7 +3309,7 @@
       379,
       506
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
+    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
     "status": "integrated"
   },
   {
@@ -3311,7 +3329,7 @@
       763,
       506
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
+    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
     "status": "integrated"
   },
   {
@@ -3331,7 +3349,7 @@
       1147,
       506
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
+    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
     "status": "integrated"
   },
   {
@@ -3351,7 +3369,7 @@
       1531,
       506
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
+    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
     "status": "integrated"
   },
   {
@@ -3371,7 +3389,7 @@
       379,
       746
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
+    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
     "status": "integrated"
   },
   {
@@ -3391,7 +3409,7 @@
       763,
       746
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
+    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
     "status": "integrated"
   },
   {
@@ -3411,7 +3429,7 @@
       1147,
       746
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
+    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
     "status": "integrated"
   },
   {
@@ -3431,7 +3449,7 @@
       1531,
       746
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
+    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
     "status": "integrated"
   },
   {
@@ -3451,7 +3469,7 @@
       379,
       1017
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
+    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
     "status": "integrated"
   },
   {
@@ -3471,7 +3489,7 @@
       762,
       1017
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
+    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
     "status": "integrated"
   },
   {
@@ -3491,7 +3509,7 @@
       1147,
       1017
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
+    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
     "status": "integrated"
   },
   {
@@ -3511,7 +3529,7 @@
       1531,
       1017
     ],
-    "review": "Source timeline and actual gutter overlay plus all native crops visually reviewed; native aspect ratio preserved.",
+    "review": "review_required: previous v1 visual identity, horse rider and paragraph mapping defects; revision underway",
     "status": "integrated"
   }
 ]

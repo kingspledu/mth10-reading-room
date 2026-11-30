@@ -7,9 +7,9 @@
   "integrated_scenes": 176,
   "character_sheets_status": "Jack and Annie retained; seven other sheets reviewed in actual MTH04 cartoon style",
   "chapter_briefs": 10,
-  "public_deployment_status": "16 text parts, character references and 176 reviewed illustrations; illustration production incomplete",
+  "public_deployment_status": "176 registered illustrations; 16 registered scenes awaiting this correction pass. Earlier Chapter3 defects remain.",
   "browser_qa": "not_performed",
-  "scene_count_status": "108 preliminary candidates remain after 176 integrated scenes; minimum 7 additional 4x4 grids, subject to semantic review",
+  "scene_count_status": "114 unillustrated source candidates from Chapter6 Part2 through Chapter10; minimum 8 new grids. Revisions counted separately.",
   "public_deployment_authorized": true,
   "public_url": "https://kingspledu.github.io/mth10-reading-room/",
   "character_sheets": 9,
@@ -17,10 +17,11 @@
   "environment_sheets": 1,
   "scene_candidate_count": 284,
   "completed_story_batches": 11,
-  "image_generation_status": "batch011_generated_integrated_crop_reviewed",
+  "image_generation_status": "revision of scenes 145-160 complete; no new scene count credited",
   "approved_pending_scenes": 0,
-  "remaining_preliminary_scene_candidates": 108,
-  "remaining_estimate": 108,
-  "remaining_estimated_batches": 7,
-  "quality_audit_status": "Known earlier source-level visual defects remain; see production-notes.md"
+  "remaining_preliminary_scene_candidates": 114,
+  "remaining_estimate": 114,
+  "remaining_estimated_batches": 8,
+  "quality_audit_status": "Batches10/11 v1 require source/identity/rider correction. Earlier Chapter3 hats/colt defects also remain.",
+  "review_required_registered_scenes": 16
 }
